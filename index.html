@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CN Platform - Computer Networks</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="bg-network-overlay"></div>
+    <div class="bg-globe-left"></div>
+
+    <!-- الشريط العلوي -->
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            <i class="fa-solid fa-globe"></i>
+            <span>CN Platform</span>
+        </a>
+
+        <div class="nav-links">
+            <a href="index.html" class="active"><i class="fa-solid fa-house"></i> Home</a>
+            <a href="theory.html"><i class="fa-solid fa-book-open"></i> About</a>
+            <a href="choose-lang.html"><i class="fa-solid fa-gear"></i> Settings</a>
+        </div>
+
+        <div class="nav-controls">
+            <div class="theme-toggle">
+                <button id="btn-dark" class="theme-btn active" onclick="applyTheme('dark')">
+                    <i class="fa-solid fa-moon"></i> Dark
+                </button>
+                <button id="btn-light" class="theme-btn" onclick="applyTheme('light')">
+                    <i class="fa-solid fa-sun"></i> Light
+                </button>
+            </div>
+            <i class="fa-solid fa-circle-info info-icon" title="Computer Networks Learning Platform"></i>
+        </div>
+    </nav>
+
+    <!-- المحتوى الرئيسي -->
+    <main class="main-container">
+        <header class="hero-header">
+            <h1 class="hero-title">NETWORKS</h1>
+            <p class="hero-subtitle"><span>Computer Networks</span> – مادة الشبكات</p>
+            <p class="hero-tagline">LEARN &nbsp;•&nbsp; PRACTICE &nbsp;•&nbsp; TEST YOUR KNOWLEDGE</p>
+        </header>
+
+        <div class="sections-grid">
+            <!-- البطاقة اليسرى: القسم العملي -->
+            <section class="section-card">
+                <div class="card-top-icon">
+                    <i class="fa-solid fa-display"></i>
+                </div>
+                <h2 class="card-title-ar">القسم العملي</h2>
+                <p class="card-title-en">Practical Section</p>
+
+                <div class="card-items">
+                    <a href="lectures.html?type=videos" class="action-item">
+                        <div class="item-left">
+                            <div class="item-icon-box">
+                                <i class="fa-solid fa-play"></i>
+                            </div>
+                            <div class="item-text">
+                                <span class="item-title-ar">الفيديوهات</span>
+                                <span class="item-title-en">Practical Videos</span>
+                            </div>
+                        </div>
+                        <i class="fa-solid fa-chevron-right item-arrow"></i>
+                    </a>
+
+                    <a href="lectures.html?type=explanations" class="action-item">
+                        <div class="item-left">
+                            <div class="item-icon-box">
+                                <i class="fa-regular fa-file-lines"></i>
+                            </div>
+                            <div class="item-text">
+                                <span class="item-title-ar">الشروحات</span>
+                                <span class="item-title-en">Explanations</span>
+                            </div>
+                        </div>
+                        <i class="fa-solid fa-chevron-right item-arrow"></i>
+                    </a>
+                </div>
+            </section>
+
+            <!-- البطاقة اليمنى: القسم النظري -->
+            <section class="section-card">
+                <div class="card-top-icon">
+                    <i class="fa-solid fa-book-open"></i>
+                </div>
+                <h2 class="card-title-ar">القسم النظري</h2>
+                <p class="card-title-en">Theory Section</p>
+
+                <div class="card-items">
+                    <a href="lectures.html?lang=en" class="action-item">
+                        <div class="item-left">
+                            <div class="item-icon-box">
+                                <i class="fa-regular fa-file-pdf"></i>
+                            </div>
+                            <div class="item-text">
+                                <span class="item-title-ar">المحاضرات الأصلية</span>
+                                <span class="item-title-en">Original Lectures</span>
+                            </div>
+                        </div>
+                        <i class="fa-solid fa-chevron-right item-arrow"></i>
+                    </a>
+
+                    <a href="lectures.html?lang=ar" class="action-item">
+                        <div class="item-left">
+                            <div class="item-icon-box">
+                                <i class="fa-solid fa-globe"></i>
+                            </div>
+                            <div class="item-text">
+                                <span class="item-title-ar">المحاضرات العربية</span>
+                                <span class="item-title-en">Arabic Lectures</span>
+                            </div>
+                        </div>
+                        <i class="fa-solid fa-chevron-right item-arrow"></i>
+                    </a>
+
+                    <a href="quiz.html" class="action-item">
+                        <div class="item-left">
+                            <div class="item-icon-box">
+                                <i class="fa-solid fa-list-check"></i>
+                            </div>
+                            <div class="item-text">
+                                <span class="item-title-ar">اختبر معلوماتك</span>
+                                <span class="item-title-en">Take a Quiz</span>
+                            </div>
+                        </div>
+                        <i class="fa-solid fa-chevron-right item-arrow"></i>
+                    </a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        Computer Networks Learning Platform
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
