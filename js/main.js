@@ -32,24 +32,24 @@ function applyTheme(theme) {
 // بيانات المحاضرات (1 إلى 7 فردية، و 8 + 9 مدمجة في بطاقة واحدة)
 const lecturesData = {
     en: [
-        { num: "1", title: "Lecture 1: Introduction to Computer Networks", file: "pdfs/en/lecture1.pdf" },
-        { num: "2", title: "Lecture 2: OSI & TCP/IP Reference Models", file: "pdfs/en/lecture2.pdf" },
-        { num: "3", title: "Lecture 3: Physical Layer & Transmission Media", file: "pdfs/en/lecture3.pdf" },
-        { num: "4", title: "Lecture 4: Data Link Layer & Switching", file: "pdfs/en/lecture4.pdf" },
-        { num: "5", title: "Lecture 5: Network Layer & IP Addressing", file: "pdfs/en/lecture5.pdf" },
-        { num: "6", title: "Lecture 6: Routing Algorithms & Protocols", file: "pdfs/en/lecture6.pdf" },
-        { num: "7", title: "Lecture 7: Transport Layer (TCP & UDP)", file: "pdfs/en/lecture7.pdf" },
-        { num: "8 - 9", title: "Lectures 8 & 9: Application Layer & Network Security (Combined)", file: "pdfs/en/lecture8-9.pdf" }
+        { num: "1", title: "Lecture 1: Introduction to Computer Networks", file: "pdfs/en/Lecture1.pdf" },
+        { num: "2", title: "Lecture 2: OSI & TCP/IP Reference Models", file: "pdfs/en/Lecture2.pdf" },
+        { num: "3", title: "Lecture 3: Physical Layer & Transmission Media", file: "pdfs/en/Lecture3.pdf" },
+        { num: "4", title: "Lecture 4: Data Link Layer & Switching", file: "pdfs/en/Lecture4.pdf" },
+        { num: "5", title: "Lecture 5: Network Layer & IP Addressing", file: "pdfs/en/Lecture5.pdf" },
+        { num: "6", title: "Lecture 6: Routing Algorithms & Protocols", file: "pdfs/en/Lecture6.pdf" },
+        { num: "7", title: "Lecture 7: Transport Layer (TCP & UDP)", file: "pdfs/en/Lecture7.pdf" },
+        { num: "8 - 9", title: "Lectures 8 & 9: Application Layer & Network Security (Combined)", file: "pdfs/en/Lecture8-9.pdf" }
     ],
     ar: [
-        { num: "1", title: "المحاضرة الأولى: مقدمة في شبكات الحاسوب", file: "pdfs/ar/lecture1.pdf" },
-        { num: "2", title: "المحاضرة الثانية: نماذج OSI و TCP/IP", file: "pdfs/ar/lecture2.pdf" },
-        { num: "3", title: "المحاضرة الثالثة: الطبقة الفيزيائية ووسائط النقل", file: "pdfs/ar/lecture3.pdf" },
-        { num: "4", title: "المحاضرة الرابعة: طبقة ربط البيانات والتبديل", file: "pdfs/ar/lecture4.pdf" },
-        { num: "5", title: "المحاضرة الخامسة: طبقة الشبكة وعنونة IP", file: "pdfs/ar/lecture5.pdf" },
-        { num: "6", title: "المحاضرة السادسة: خوارزميات وبروتوكولات التوجيه", file: "pdfs/ar/lecture6.pdf" },
-        { num: "7", title: "المحاضرة السابعة: طبقة النقل (TCP و UDP)", file: "pdfs/ar/lecture7.pdf" },
-        { num: "8 - 9", title: "المحاضرة الثامنة والتاسعة: طبقة التطبيقات وأمن الشبكات (مجموعة)", file: "pdfs/ar/lecture8-9.pdf" }
+        { num: "1", title: "المحاضرة الأولى: مقدمة في شبكات الحاسوب", file: "pdfs/ar/Lecture1.pdf" },
+        { num: "2", title: "المحاضرة الثانية: نماذج OSI و TCP/IP", file: "pdfs/ar/Lecture2.pdf" },
+        { num: "3", title: "المحاضرة الثالثة: الطبقة الفيزيائية ووسائط النقل", file: "pdfs/ar/Lecture3.pdf" },
+        { num: "4", title: "المحاضرة الرابعة: طبقة ربط البيانات والتبديل", file: "pdfs/ar/Lecture4.pdf" },
+        { num: "5", title: "المحاضرة الخامسة: طبقة الشبكة وعنونة IP", file: "pdfs/ar/Lecture5.pdf" },
+        { num: "6", title: "المحاضرة السادسة: خوارزميات وبروتوكولات التوجيه", file: "pdfs/ar/Lecture6.pdf" },
+        { num: "7", title: "المحاضرة السابعة: طبقة النقل (TCP و UDP)", file: "pdfs/ar/Lecture7.pdf" },
+        { num: "8 - 9", title: "المحاضرة الثامنة والتاسعة: طبقة التطبيقات وأمن الشبكات (مجموعة)", file: "pdfs/ar/Lecture8-9.pdf" }
     ]
 };
 
